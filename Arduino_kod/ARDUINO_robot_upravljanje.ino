@@ -63,7 +63,7 @@ void setup() {
     k[i] = KORACI_OKR * i_p[i] / 360.0;
     motor[i].setCurrentPosition(0);               // početni položaj
     pinMode(ENA_PIN[i], OUTPUT);
-    digitalWrite(ENA_PIN[i], LOW);                // driver uključen (provjeriti spoj ENA)
+    digitalWrite(ENA_PIN[i], LOW);                // driver uključen 
     if (ENDSTOP_PIN[i] >= 0) pinMode(ENDSTOP_PIN[i], INPUT);
   }
   prihvatnica.attach(SERVO_PIN);

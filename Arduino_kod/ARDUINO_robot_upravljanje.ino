@@ -17,7 +17,7 @@ const int DIR_PIN[N]   = {28, 31, 10, 24,  4,  7};
 const int ENA_PIN[N]   = {29, 32, 11, 25,  5,  8};
 const int ENDSTOP_PIN[N] = {38, 37, 36, 33, 34, -1};   // zglob 6 nema krajnji prekidač
 const int SERVO_PIN    = 26;
-const int ENDSTOP_AKTIVAN = LOW;                  // razina kad je prekidač pritisnut (provjeriti)
+const int ENDSTOP_AKTIVAN = HIGH;               // NC prekidači: aktiviran prekidač
 
 const float KORACI_OKR = 200 * 8;                 // koraci motora po okretaju (mikrokorak 1/8)
 const float i_p[N]  = {23.33, 19.0, 22.5, 23.31, 16.5, 19.19};  // prijenosni omjeri
